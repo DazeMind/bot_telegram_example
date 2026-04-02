@@ -1,5 +1,5 @@
 <?php
-$token = "8619698515:AAGGlD0caowiaTaVa4dQe5YopqPNZXaK16A";
+$token = "8547369590:AAFnITTBYETjRopmY7U7hJREcnnBEKR5S3o";
 
 $input = file_get_contents("php://input");
 file_put_contents("log.txt", "Fecha: " . date("Y-m-d H:i:s") . " - Input: " . $input . PHP_EOL, FILE_APPEND);
